@@ -55,16 +55,6 @@ The window shows the full structure of the folder. Adjust it with the toggles, t
 **Settings → Apps → Installed apps → DirStructure → Uninstall.**
 This removes the program, the right-click entry and the Start Menu shortcut.
 
-## Build from source
-
-Requires Python 3.9+ on Windows.
-
-```
-build.bat
-```
-
-This installs `customtkinter` and `pyinstaller` and produces a single file: `dist\DirStructure.exe`. Keep `dirstructure.py`, `icon.ico` and `build.bat` in the same folder.
-
 ## Files
 
 | File | Purpose |
