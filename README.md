@@ -54,12 +54,3 @@ The window shows the full structure of the folder. Adjust it with the toggles, t
 
 **Settings → Apps → Installed apps → DirStructure → Uninstall.**
 This removes the program, the right-click entry and the Start Menu shortcut.
-
-## Files
-
-| File | Purpose |
-|---|---|
-| `dirstructure.py` | The app and its built-in installer |
-| `icon.ico` | App icon |
-| `build.bat` | One-click build script |
-| `screenshots/` | Images used in this README |
