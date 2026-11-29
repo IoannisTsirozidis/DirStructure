@@ -16,8 +16,6 @@ notes/
 └── README.md
 ```
 
-> **Note:** the images below are illustrative mockups. Replace the files in `screenshots/` with real screenshots from your PC if you want the README to match your system exactly.
-
 ## Install
 
 1. Download **`DirStructure.exe`**.
